@@ -1,0 +1,12 @@
+{
+  "name": "web3-dapp-test",
+  "version": "1.0.0",
+  "description": "EVM smart contracts and Web3 dApp integration",
+  "dependencies": {
+    "ethers": "^6.13.4"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.15",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0"
+  }
+}
